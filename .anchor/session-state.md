@@ -1,22 +1,24 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2027-01-01 17:58:30_  ·  branch: `claude/tender-ritchie-4nupej`
+_Updated: 2027-01-01 18:08:07_  ·  branch: `claude/tender-ritchie-4nupej`
 
 ## Uncommitted changes
 ```
  M .anchor/session-state.md
  M .claude/handoff-nudge-state.json
+?? .claude/handoffs/
 ```
 
 Diff stat:
 ```
- .anchor/session-state.md         | 16 ++--------------
- .claude/handoff-nudge-state.json |  2 +-
- 2 files changed, 3 insertions(+), 15 deletions(-)
+ .anchor/session-state.md         | 17 ++---------------
+ .claude/handoff-nudge-state.json |  4 ++--
+ 2 files changed, 4 insertions(+), 17 deletions(-)
 ```
 
 ## Recent commits
 ```
+b60a2fb chore: update session state files
 9448e61 chore: update .claude state and add .anchor config
 c0158cb chore: add initial .claude configuration
 ```
